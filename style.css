@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 100;
+  box-sizing: border-box;
+}
+
+body {
+  
+}
+
+.navbar { display:flex; }
+
+.cards { 
+  display:flex;
+  justify-content: center; 
+}
+
+.card {
+  border:1px solid rgb(10, 9, 9);
+  width:200px;
+}
+
+img {
+  max-width:100%;
+}
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
